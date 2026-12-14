@@ -1,5 +1,6 @@
 <!-- Target `dev`. Maintainers promote dev -> test -> main. -->
 <!-- Title prefixes: feat(scope):, fix(scope):, docs(scope):, ci:, chore:. -->
+<!-- Promote and Release PR title and body become the merge commit and the release notes: write them for release readers. -->
 <!-- Promote PR title: promote: <summary> to test|main. Release PR title: Release vX.Y.Z — <themes>. -->
 
 ## Summary
