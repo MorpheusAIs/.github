@@ -26,4 +26,6 @@ Supported version: latest release on main. Fixes land on dev and are promoted to
 
 Bounty program terms: [Bug Bounty Program](https://github.com/MorpheusAIs/Docs/blob/main/Security%20Audit%20Reports/Bug%20Bounty%20Program.md).
 
+Known issues: [known-issues registry](https://github.com/MorpheusAIs/Docs/blob/main/Security%20Audit%20Reports/KNOWN_ISSUES.md). Reports that repeat a listed issue are closed with a reference to its ID.
+
 Acknowledgement target: 3 business days.
