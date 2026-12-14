@@ -52,7 +52,9 @@ Public discussion categories live at https://github.com/orgs/MorpheusAIs/discuss
 - Promotion and release PRs are Maintainers only.
   - Promotion PR: `promote: <summary> to test` or `to main`.
   - Release PR into main: `Release vX.Y.Z — <themes>`.
-  - Promotions use merge commits.
+  - Promotions use merge commits. Never back-merge; changes only promote forward.
+  - The title and body of a promotion or release PR become the merge commit message and the release notes. Write them for the person reading the release.
+  - Release notes are not grouped by label.
 - Fork PR workflows run only after a maintainer approves the PR; fork PRs get a read-only token and no secrets.
 
 ## 6. Rules for agents

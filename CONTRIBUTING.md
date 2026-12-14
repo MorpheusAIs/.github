@@ -38,7 +38,23 @@ Only Maintainers open promotion and release PRs.
 
 - Promotion PR title: `promote: <summary> to test` or `to main`.
 - Release PR into main: `Release vX.Y.Z — <themes>`.
-- Promotions use merge commits.
+- Promotions use merge commits. Changes only promote forward; never merge a downstream branch back into `dev`.
+
+### Release notes
+
+- The title and body of a promotion or release PR are the release notes. Maintainers write them for the people who will read the release.
+- The merge setting uses the PR title and body as the merge commit message.
+- In repos that publish GitHub Releases, the release workflow puts that merge commit message in the release body with `gh release create --notes-file`.
+- Release notes are not generated from labels or commit lists.
+
+| Repo | Path to production | Release notes doc |
+| --- | --- | --- |
+| Node | feat → dev → test → main | [.ai-docs/release-notes.md](https://github.com/MorpheusAIs/Morpheus-Lumerin-Node/blob/main/.ai-docs/release-notes.md) |
+| API | feat → dev → test → main | [.ai-docs/release-notes.md](https://github.com/MorpheusAIs/Morpheus-Marketplace-API/blob/dev/.ai-docs/release-notes.md) |
+| APP | feat → dev → main | [.ai-docs/release-notes.md](https://github.com/MorpheusAIs/Morpheus-Marketplace-APP/blob/dev/.ai-docs/release-notes.md) |
+| Uplink | feat → main | [.ai-docs/release-notes.md](https://github.com/MorpheusAIs/Morpheus-Uplink/blob/main/.ai-docs/release-notes.md) |
+
+Uplink has one long-lived branch, so every feature PR that reaches `main` with code changes is a release, and its title and body are the release notes. APP deploys `dev` and `main` through AWS Amplify and has no `test` branch.
 
 ## Workflows on fork PRs
 
